@@ -1,0 +1,283 @@
+*, html {
+    margin:0;
+    padding:0;
+}
+
+body {
+    height: 100vh;
+    background-color: rgb(255, 217, 223);
+    zoom: 150%;
+}
+
+.container-navbar {
+    background-color: #fcf8f1;
+    width: 100%;
+    height: 100%;
+}
+
+.star {
+    width: 10%;
+    height: 10%;
+    padding: 0 10px;
+}
+
+.ul-navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+    list-style: none;
+}
+
+.li-navbar {
+    border:1px solid rgb(209, 208, 195);
+    border-radius: 10px;
+    background-color: #fcfaf7;
+    list-style-type: none;
+    padding: 10px;
+    margin:7px;
+    color:#d35b6f;
+    font-family: times new romas;
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.li-navbar:hover {
+  transform: scale(1.1);
+  color: #73aaee;
+}
+
+.container-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.img-content {
+    width: 200px;
+    height: auto;
+    border: 10px solid #fcf8f1;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.link-ig {
+  display: inline-block;
+  text-decoration: none;
+}
+
+
+.sticker {
+    width: 25%;
+    height: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 60px;
+    animation: animasi 3s ease-in-out infinite;
+}
+
+.container-footer {
+    background-color:#fcf8f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding : 3px;
+    margin-bottom : 5px;
+    margin-top: 5px;
+}
+
+.container-footer2 {
+    background-color:#fcf8f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding : 3px;
+    margin-bottom : 5px;
+    margin-top: 5px;
+}
+
+.container-footer3 {
+    background-color:#fcf8f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding : 3px;
+    margin-bottom : 5px;
+    margin-top: 30px;
+}
+
+
+.h1 {
+    font-size: 12px;
+    font-family:times new roman ;
+    font-weight: 200;
+    color: rgb(211, 91, 111);
+}
+
+.h2 {
+    font-size: 30px;
+    font-family:times new roman ;
+    font-weight: 200;
+    color: rgb(211, 91, 111);
+}
+
+.ww {
+     width: 30px;
+    height: auto;
+    padding: 0 10px;
+}
+
+.hes {
+    width: 250px;
+    height: auto;
+    border: 10px solid #fcf8f1;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stick {
+    width: 120px;
+    height: auto;
+    padding: 0 50px;
+}
+
+.container-footer2 {
+    background-color:#fcf8f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding : 3px;
+    margin-bottom : 5px;
+    margin-top: 5px;
+}
+
+
+.logo1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10px; 
+}
+.logo {
+    width: 250px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+a img {
+    cursor: pointer;
+}
+
+.box-hobi {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.con-hobi {
+  display: flex;
+  width: max-content;
+  gap: 16px; 
+  padding-right: 16px; 
+  animation: 15s linear infinite;
+}
+
+.marquee-content img {
+  height: 150px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.box-music {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.con-music {
+  display: flex;
+  width: max-content;
+  gap: 16px; 
+  padding-right: 16px; 
+  animation: 15s linear infinite;
+}
+
+.box-food {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.con-food {
+  display: flex;
+  width: max-content;
+  gap: 16px; 
+  padding-right: 16px; 
+  animation: 15s linear infinite;
+}
+
+.box-game {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.con-game {
+  display: flex;
+  width: max-content;
+  gap: 16px; 
+  padding-right: 16px; 
+  animation: 15s linear infinite;
+}
+
+.box-film {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.con-film {
+  display: flex;
+  width: max-content;
+  gap: 16px; 
+  padding-right: 16px; 
+  animation: 15s linear infinite;
+}
+
+@keyframes geser-foto {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes animasi {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
